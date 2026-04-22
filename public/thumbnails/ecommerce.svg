@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#050505"/>
+  <pattern id="g" x="0" y="0" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#6366f1" stroke-width="0.12" opacity="0.2"/>
+  </pattern>
+  <rect width="800" height="500" fill="url(#g)"/>
+
+  <!-- Browser -->
+  <rect x="40" y="30" width="720" height="440" rx="12" fill="#0d0d0d" stroke="#1f1f1f" stroke-width="1.5"/>
+  <rect x="40" y="30" width="720" height="38" rx="12" fill="#111"/>
+  <rect x="40" y="56" width="720" height="12" fill="#111"/>
+  <circle cx="66" cy="49" r="5" fill="#ff5f57"/>
+  <circle cx="84" cy="49" r="5" fill="#febc2e"/>
+  <circle cx="102" cy="49" r="5" fill="#28c840"/>
+  <text x="360" y="53" font-family="monospace" font-size="9" fill="#555" text-anchor="middle">ShopZone · E-Commerce UI · React.js + Tailwind</text>
+
+  <!-- Navbar -->
+  <rect x="56" y="84" width="688" height="44" rx="8" fill="#0d0d0d" stroke="#1a1a1a" stroke-width="1"/>
+  <text x="80" y="111" font-family="monospace" font-size="14" fill="#6366f1" font-weight="bold">🛒 ShopZone</text>
+  <rect x="280" y="92" width="280" height="28" rx="14" fill="#111" stroke="#1f1f1f" stroke-width="1"/>
+  <text x="296" y="109" font-family="monospace" font-size="8" fill="#444">🔍  Search products...</text>
+  <rect x="582" y="92" width="60" height="28" rx="6" fill="#111" stroke="#1f1f1f" stroke-width="0.8"/>
+  <text x="612" y="110" font-family="monospace" font-size="8" fill="#888" text-anchor="middle">Login</text>
+  <rect x="650" y="92" width="80" height="28" rx="6" fill="#6366f1"/>
+  <text x="672" y="105" font-family="monospace" font-size="8" fill="#fff" text-anchor="middle">🛒 Cart</text>
+  <text x="708" y="105" font-family="monospace" font-size="8" fill="#fff">3</text>
+
+  <!-- Category pills -->
+  <rect x="56" y="140" width="688" height="26" rx="5" fill="#0a0a0a" stroke="#1a1a1a" stroke-width="0.8"/>
+  <rect x="66" y="146" width="60" height="14" rx="7" fill="#6366f1" opacity="0.9"/>
+  <text x="96" y="156" font-family="monospace" font-size="7" fill="#fff" text-anchor="middle">All</text>
+  <rect x="134" y="146" width="70" height="14" rx="7" fill="#111" stroke="#333"/>
+  <text x="169" y="156" font-family="monospace" font-size="7" fill="#666" text-anchor="middle">Electronics</text>
+  <rect x="212" y="146" width="60" height="14" rx="7" fill="#111" stroke="#333"/>
+  <text x="242" y="156" font-family="monospace" font-size="7" fill="#666" text-anchor="middle">Clothing</text>
+  <rect x="280" y="146" width="60" height="14" rx="7" fill="#111" stroke="#333"/>
+  <text x="310" y="156" font-family="monospace" font-size="7" fill="#666" text-anchor="middle">Books</text>
+  <rect x="348" y="146" width="60" height="14" rx="7" fill="#111" stroke="#333"/>
+  <text x="378" y="156" font-family="monospace" font-size="7" fill="#666" text-anchor="middle">Sports</text>
+  <text x="620" y="156" font-family="monospace" font-size="7" fill="#444">Sort: Popular ▼</text>
+  <text x="690" y="156" font-family="monospace" font-size="7" fill="#444">Filter ≡</text>
+
+  <!-- Product grid - 4 cards -->
+  <!-- Card 1 - Featured -->
+  <rect x="56" y="178" width="160" height="220" rx="8" fill="#0d0d0d" stroke="#6366f1" stroke-width="0.8"/>
+  <rect x="56" y="178" width="160" height="130" rx="8" fill="#0a0a1a"/>
+  <rect x="56" y="296" width="160" height="12" fill="#0d0d0d"/>
+  <text x="136" y="240" font-family="monospace" font-size="30" text-anchor="middle" fill="#6366f1" opacity="0.7">💻</text>
+  <rect x="66" y="183" width="42" height="14" rx="7" fill="#6366f1" opacity="0.2"/>
+  <text x="87" y="193" font-family="monospace" font-size="6" fill="#6366f1" text-anchor="middle">Best Seller</text>
+  <text x="68" y="312" font-family="monospace" font-size="7" fill="#ccc" font-weight="bold">MacBook Pro M3</text>
+  <text x="68" y="326" font-family="monospace" font-size="7" fill="#888">Apple · Laptop</text>
+  <text x="68" y="342" font-family="monospace" font-size="9" fill="#FCB800" font-weight="bold">$1,299</text>
+  <text x="124" y="342" font-family="monospace" font-size="7" fill="#444" text-decoration="line-through">$1,599</text>
+  <text x="68" y="356" font-family="monospace" font-size="7" fill="#FCB800">★★★★★</text>
+  <text x="116" y="356" font-family="monospace" font-size="7" fill="#444">(2.4k)</text>
+  <rect x="68" y="364" width="136" height="22" rx="5" fill="#6366f1" opacity="0.9"/>
+  <text x="136" y="379" font-family="monospace" font-size="7" fill="#fff" text-anchor="middle">Add to Cart</text>
+
+  <!-- Card 2 -->
+  <rect x="228" y="178" width="160" height="220" rx="8" fill="#0d0d0d" stroke="#1f1f1f" stroke-width="0.8"/>
+  <rect x="228" y="178" width="160" height="130" rx="8" fill="#0a1a0a"/>
+  <rect x="228" y="296" width="160" height="12" fill="#0d0d0d"/>
+  <text x="308" y="240" font-family="monospace" font-size="30" text-anchor="middle" fill="#28c840" opacity="0.7">🎧</text>
+  <text x="240" y="312" font-family="monospace" font-size="7" fill="#ccc" font-weight="bold">Sony WH-1000XM5</text>
+  <text x="240" y="326" font-family="monospace" font-size="7" fill="#888">Sony · Headphones</text>
+  <text x="240" y="342" font-family="monospace" font-size="9" fill="#FCB800" font-weight="bold">$279</text>
+  <text x="240" y="356" font-family="monospace" font-size="7" fill="#FCB800">★★★★☆</text>
+  <text x="288" y="356" font-family="monospace" font-size="7" fill="#444">(891)</text>
+  <rect x="240" y="364" width="136" height="22" rx="5" fill="#111" stroke="#6366f1" stroke-width="0.8"/>
+  <text x="308" y="379" font-family="monospace" font-size="7" fill="#6366f1" text-anchor="middle">Add to Cart</text>
+
+  <!-- Card 3 -->
+  <rect x="400" y="178" width="160" height="220" rx="8" fill="#0d0d0d" stroke="#1f1f1f" stroke-width="0.8"/>
+  <rect x="400" y="178" width="160" height="130" rx="8" fill="#1a0a00"/>
+  <rect x="400" y="296" width="160" height="12" fill="#0d0d0d"/>
+  <text x="480" y="240" font-family="monospace" font-size="30" text-anchor="middle" fill="#FCB800" opacity="0.7">⌚</text>
+  <rect x="410" y="183" width="36" height="14" rx="7" fill="#E50914" opacity="0.2"/>
+  <text x="428" y="193" font-family="monospace" font-size="6" fill="#E50914" text-anchor="middle">-20%</text>
+  <text x="412" y="312" font-family="monospace" font-size="7" fill="#ccc" font-weight="bold">Apple Watch S9</text>
+  <text x="412" y="326" font-family="monospace" font-size="7" fill="#888">Apple · Smartwatch</text>
+  <text x="412" y="342" font-family="monospace" font-size="9" fill="#FCB800" font-weight="bold">$319</text>
+  <text x="412" y="356" font-family="monospace" font-size="7" fill="#FCB800">★★★★★</text>
+  <text x="460" y="356" font-family="monospace" font-size="7" fill="#444">(3.1k)</text>
+  <rect x="412" y="364" width="136" height="22" rx="5" fill="#111" stroke="#6366f1" stroke-width="0.8"/>
+  <text x="480" y="379" font-family="monospace" font-size="7" fill="#6366f1" text-anchor="middle">Add to Cart</text>
+
+  <!-- Card 4 -->
+  <rect x="572" y="178" width="160" height="220" rx="8" fill="#0d0d0d" stroke="#1f1f1f" stroke-width="0.8"/>
+  <rect x="572" y="178" width="160" height="130" rx="8" fill="#1a001a"/>
+  <rect x="572" y="296" width="160" height="12" fill="#0d0d0d"/>
+  <text x="652" y="240" font-family="monospace" font-size="30" text-anchor="middle" fill="#7C3AED" opacity="0.7">📱</text>
+  <text x="584" y="312" font-family="monospace" font-size="7" fill="#ccc" font-weight="bold">Samsung S24 Ultra</text>
+  <text x="584" y="326" font-family="monospace" font-size="7" fill="#888">Samsung · Phone</text>
+  <text x="584" y="342" font-family="monospace" font-size="9" fill="#FCB800" font-weight="bold">$1,199</text>
+  <text x="584" y="356" font-family="monospace" font-size="7" fill="#FCB800">★★★★☆</text>
+  <text x="632" y="356" font-family="monospace" font-size="7" fill="#444">(567)</text>
+  <rect x="584" y="364" width="136" height="22" rx="5" fill="#111" stroke="#6366f1" stroke-width="0.8"/>
+  <text x="652" y="379" font-family="monospace" font-size="7" fill="#6366f1" text-anchor="middle">Add to Cart</text>
+
+  <!-- Cart sidebar -->
+  <rect x="56" y="410" width="250" height="46" rx="8" fill="#0d0d0d" stroke="#6366f1" stroke-width="0.5" opacity="0.8"/>
+  <text x="72" y="427" font-family="monospace" font-size="8" fill="#6366f1" font-weight="bold">🛒 Cart (3 items)</text>
+  <text x="72" y="442" font-family="monospace" font-size="8" fill="#888">Subtotal: <tspan fill="#FCB800" font-weight="bold">$1,897.00</tspan></text>
+  <rect x="400" y="410" width="344" height="46" rx="8" fill="#6366f1" opacity="0.1" stroke="#6366f1" stroke-width="0.5"/>
+  <text x="580" y="437" font-family="monospace" font-size="8" fill="#aaa" text-anchor="middle">React.js · Tailwind CSS · Component-based UI</text>
+
+  <text x="400" y="488" font-family="monospace" font-size="9" fill="#222" text-anchor="middle">E-COMMERCE UI · REACT.JS + TAILWIND CSS</text>
+</svg>

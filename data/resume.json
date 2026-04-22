@@ -1,0 +1,67 @@
+{
+  "name": "Zeeshan Haider",
+  "title": "BS Computer Science Student · AI Engineer",
+  "location": "Gulshan Ravi, Lahore, Pakistan",
+  "phone": "+92 3075605800",
+  "email": "zeeshandbase@gmail.com",
+  "github": "github.com/zeeshanhaider",
+  "linkedin": "linkedin.com/in/zeeshanhaider",
+  "summary": "A dedicated Computer Science student pursuing a BSCS degree at Punjab University with a strong interest in web development, Python programming, and modern AI technologies. Actively developing advanced skills in Python, Machine Learning, and Deep Learning at NAVTTC (Corvit). Eager to begin a professional career and contribute effectively to real-world AI projects.",
+  "roles": [
+    "Database Management System (DBMS)",
+    "Data Analyst",
+    "Data Scientist",
+    "Python Developer",
+    "Generative AI Engineer",
+    "Multi-Agent Workflow / Agentic RAG Specialist"
+  ],
+  "education": [
+    {
+      "degree": "Bachelor of Computer Science (BSCS)",
+      "institution": "Punjab University",
+      "period": "2023 – 2027",
+      "status": "Present · 6th Semester"
+    },
+    {
+      "degree": "Intermediate in Computer Science (ICS)",
+      "institution": "Government Islamia College, Lahore",
+      "period": "2021 – 2023",
+      "status": "Completed"
+    }
+  ],
+  "experience": [
+    {
+      "company": "NAVTTC (Corvit Systems)",
+      "role": "AI Engineer",
+      "period": "2024 – Present",
+      "description": "Building AI-powered solutions including MCP integrations, agentic chatbots with FastAPI, and multi-agent RAG workflows using Claude and other LLMs.",
+      "highlights": [
+        "Built agentic chatbots using FastAPI and Anthropic Claude",
+        "Integrated MCP (Model Context Protocol) for tool-use pipelines",
+        "Developed multi-agent RAG workflows for document intelligence",
+        "Claude + BigQuery integration via MCP"
+      ]
+    }
+  ],
+  "certifications": [
+    "Artificial Intelligence",
+    "SQL",
+    "SQL Injection",
+    "Microsoft Azure"
+  ],
+  "softSkills": [
+    "Teamwork",
+    "Time Management",
+    "Problem Solver",
+    "Leadership",
+    "Effective Communication",
+    "Critical Thinking"
+  ],
+  "skills": {
+    "languages": ["Python", "JavaScript", "C++", "OOP", "DSA", "MySQL"],
+    "web": ["HTML", "CSS", "TailwindCSS", "React.js", "FastAPI"],
+    "ai_ml": ["Generative AI", "Agentic RAG", "Multi-Agent Workflows", "LangChain", "Ollama", "MCP", "LiveKit"],
+    "ml_dl": ["NumPy", "Pandas", "Matplotlib", "Scikit-Learn", "TensorFlow", "PyTorch", "NLP", "Neural Networks"],
+    "tools": ["Docker", "Git", "GitHub", "Streamlit", "OpenUI", "BigQuery", "Microsoft Azure"]
+  }
+}

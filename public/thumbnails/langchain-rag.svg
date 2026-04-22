@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#050505"/>
+  <pattern id="g" x="0" y="0" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1C3C3C" stroke-width="0.3" opacity="0.5"/>
+  </pattern>
+  <rect width="800" height="500" fill="url(#g)"/>
+  <ellipse cx="400" cy="250" rx="300" ry="180" fill="#1C3C3C" opacity="0.08"/>
+
+  <!-- Browser chrome -->
+  <rect x="40" y="30" width="720" height="440" rx="12" fill="#0d0d0d" stroke="#1f1f1f" stroke-width="1.5"/>
+  <rect x="40" y="30" width="720" height="38" rx="12" fill="#111"/>
+  <rect x="40" y="56" width="720" height="12" fill="#111"/>
+  <circle cx="66" cy="49" r="5" fill="#ff5f57"/>
+  <circle cx="84" cy="49" r="5" fill="#febc2e"/>
+  <circle cx="102" cy="49" r="5" fill="#28c840"/>
+  <text x="360" y="53" font-family="monospace" font-size="9" fill="#555" text-anchor="middle">Ollama + LangChain RAG Pipeline</text>
+
+  <!-- Left: Document ingestion panel -->
+  <rect x="56" y="84" width="200" height="370" rx="8" fill="#0a0a0a" stroke="#1a1a1a" stroke-width="1"/>
+  <text x="156" y="108" font-family="monospace" font-size="10" fill="#3ECF8E" text-anchor="middle" font-weight="bold">📁 DOCUMENTS</text>
+  <line x1="66" y1="118" x2="246" y2="118" stroke="#1f1f1f" stroke-width="1"/>
+
+  <!-- Document items -->
+  <rect x="66" y="128" width="180" height="32" rx="5" fill="#0f1f17" stroke="#3ECF8E" stroke-width="0.7"/>
+  <text x="78" y="146" font-family="monospace" font-size="8" fill="#3ECF8E">📄 research_paper.pdf</text>
+  <text x="78" y="157" font-family="monospace" font-size="7" fill="#555">42 chunks · indexed ✓</text>
+
+  <rect x="66" y="168" width="180" height="32" rx="5" fill="#0f1f17" stroke="#3ECF8E" stroke-width="0.7" opacity="0.7"/>
+  <text x="78" y="186" font-family="monospace" font-size="8" fill="#3ECF8E">📝 notes.txt</text>
+  <text x="78" y="197" font-family="monospace" font-size="7" fill="#555">18 chunks · indexed ✓</text>
+
+  <rect x="66" y="208" width="180" height="32" rx="5" fill="#111" stroke="#1f1f1f" stroke-width="0.7"/>
+  <text x="78" y="226" font-family="monospace" font-size="8" fill="#aaa">📊 dataset.csv</text>
+  <text x="78" y="237" font-family="monospace" font-size="7" fill="#555">Processing... 67%</text>
+  <rect x="78" y="240" width="120" height="4" rx="2" fill="#1f1f1f"/>
+  <rect x="78" y="240" width="80" height="4" rx="2" fill="#3ECF8E"/>
+
+  <rect x="66" y="248" width="180" height="32" rx="5" fill="#111" stroke="#1f1f1f" stroke-width="0.7"/>
+  <text x="78" y="266" font-family="monospace" font-size="8" fill="#555">📑 arxiv_paper.pdf</text>
+  <text x="78" y="277" font-family="monospace" font-size="7" fill="#444">Queued</text>
+
+  <!-- Vector store stats -->
+  <rect x="66" y="300" width="180" height="60" rx="6" fill="#0d0d0d" stroke="#1f1f1f" stroke-width="0.8"/>
+  <text x="156" y="318" font-family="monospace" font-size="8" fill="#888" text-anchor="middle">ChromaDB Vector Store</text>
+  <text x="156" y="334" font-family="monospace" font-size="11" fill="#3ECF8E" text-anchor="middle" font-weight="bold">2,847</text>
+  <text x="156" y="348" font-family="monospace" font-size="7" fill="#555" text-anchor="middle">embeddings stored</text>
+
+  <rect x="66" y="376" width="180" height="32" rx="6" fill="#0f1f17" stroke="#3ECF8E" stroke-width="0.5"/>
+  <text x="156" y="394" font-family="monospace" font-size="8" fill="#3ECF8E" text-anchor="middle">Model: nomic-embed-text</text>
+  <text x="156" y="406" font-family="monospace" font-size="7" fill="#555" text-anchor="middle">Local · 100% Private</text>
+
+  <!-- Right: Q&A Interface -->
+  <rect x="272" y="84" width="472" height="370" rx="8" fill="#080808" stroke="#1a1a1a" stroke-width="1"/>
+
+  <!-- Header -->
+  <rect x="272" y="84" width="472" height="44" rx="8" fill="#0d0d0d"/>
+  <rect x="272" y="112" width="472" height="16" fill="#0d0d0d"/>
+  <text x="298" y="104" font-family="monospace" font-size="10" fill="#fff" font-weight="bold">RAG Question & Answer</text>
+  <text x="298" y="116" font-family="monospace" font-size="8" fill="#555">Ollama Llama3 · LangChain · ChromaDB · Local</text>
+
+  <!-- Q&A messages -->
+  <!-- User Q1 -->
+  <rect x="490" y="144" width="240" height="34" rx="8" fill="#3ECF8E" opacity="0.15" stroke="#3ECF8E" stroke-width="0.5"/>
+  <text x="502" y="158" font-family="monospace" font-size="8" fill="#3ECF8E">You</text>
+  <text x="502" y="171" font-family="monospace" font-size="8" fill="#ddd">What is RAG and how does it work?</text>
+
+  <!-- Retrieval step -->
+  <rect x="288" y="188" width="390" height="22" rx="5" fill="#0f1f17" stroke="#3ECF8E" stroke-width="0.5" opacity="0.7"/>
+  <text x="300" y="203" font-family="monospace" font-size="8" fill="#3ECF8E">🔍 Retrieved 3 relevant chunks from research_paper.pdf</text>
+
+  <!-- AI Answer -->
+  <rect x="288" y="220" width="330" height="90" rx="8" fill="#111" stroke="#1f1f1f" stroke-width="1"/>
+  <text x="300" y="236" font-family="monospace" font-size="8" fill="#888">Assistant · Llama 3</text>
+  <text x="300" y="252" font-family="monospace" font-size="8" fill="#ccc">RAG (Retrieval-Augmented Generation)</text>
+  <text x="300" y="266" font-family="monospace" font-size="8" fill="#ccc">combines retrieval of relevant documents</text>
+  <text x="300" y="280" font-family="monospace" font-size="8" fill="#ccc">with LLM generation to ground answers</text>
+  <text x="300" y="294" font-family="monospace" font-size="8" fill="#ccc">in real source material...</text>
+
+  <!-- Sources -->
+  <text x="288" y="326" font-family="monospace" font-size="7" fill="#555">Sources:</text>
+  <rect x="288" y="332" width="110" height="18" rx="9" fill="#1a1a1a" stroke="#2a2a2a" stroke-width="0.8"/>
+  <text x="343" y="344" font-family="monospace" font-size="7" fill="#3ECF8E" text-anchor="middle">📄 research_paper.pdf p.3</text>
+  <rect x="406" y="332" width="100" height="18" rx="9" fill="#1a1a1a" stroke="#2a2a2a" stroke-width="0.8"/>
+  <text x="456" y="344" font-family="monospace" font-size="7" fill="#3ECF8E" text-anchor="middle">📝 notes.txt §2</text>
+
+  <!-- User Q2 -->
+  <rect x="490" y="362" width="240" height="22" rx="8" fill="#3ECF8E" opacity="0.12" stroke="#3ECF8E" stroke-width="0.5"/>
+  <text x="502" y="377" font-family="monospace" font-size="8" fill="#ddd">Compare dense vs sparse retrieval</text>
+
+  <!-- Input bar -->
+  <rect x="288" y="396" width="444" height="42" rx="8" fill="#111" stroke="#1f1f1f" stroke-width="1"/>
+  <text x="304" y="421" font-family="monospace" font-size="8" fill="#333">Ask a question about your documents...</text>
+  <rect x="704" y="402" width="22" height="22" rx="5" fill="#3ECF8E" opacity="0.8"/>
+  <text x="715" y="417" font-family="monospace" font-size="11" fill="#000" text-anchor="middle">↑</text>
+
+  <text x="400" y="488" font-family="monospace" font-size="9" fill="#222" text-anchor="middle">OLLAMA + LANGCHAIN RAG · LOCAL · PRIVATE · NO CLOUD</text>
+</svg>

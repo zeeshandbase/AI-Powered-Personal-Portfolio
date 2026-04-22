@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#050505"/>
+  <!-- Grid pattern -->
+  <pattern id="g" x="0" y="0" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FCB800" stroke-width="0.15" opacity="0.3"/>
+  </pattern>
+  <rect width="800" height="500" fill="url(#g)"/>
+  <!-- Glow -->
+  <ellipse cx="400" cy="250" rx="300" ry="200" fill="#FCB800" opacity="0.04"/>
+
+  <!-- Browser bar -->
+  <rect x="40" y="30" width="720" height="440" rx="12" fill="#0d0d0d" stroke="#1f1f1f" stroke-width="1.5"/>
+  <rect x="40" y="30" width="720" height="38" rx="12" fill="#111"/>
+  <rect x="40" y="56" width="720" height="12" fill="#111"/>
+  <circle cx="66" cy="49" r="5" fill="#ff5f57"/>
+  <circle cx="84" cy="49" r="5" fill="#febc2e"/>
+  <circle cx="102" cy="49" r="5" fill="#28c840"/>
+  <rect x="160" y="40" width="400" height="18" rx="4" fill="#1a1a1a" stroke="#2a2a2a" stroke-width="1"/>
+  <text x="360" y="53" font-family="monospace" font-size="9" fill="#555" text-anchor="middle">localhost:8000 — Agentic RAG Chatbot</text>
+
+  <!-- Chat interface -->
+  <!-- Left sidebar -->
+  <rect x="56" y="84" width="180" height="370" rx="8" fill="#0a0a0a" stroke="#1a1a1a" stroke-width="1"/>
+  <text x="146" y="108" font-family="monospace" font-size="10" fill="#FCB800" text-anchor="middle" font-weight="bold">AGENT TOOLS</text>
+  <line x1="70" y1="118" x2="222" y2="118" stroke="#1f1f1f" stroke-width="1"/>
+
+  <!-- Tool cards -->
+  <rect x="66" y="126" width="160" height="36" rx="6" fill="#111" stroke="#FCB800" stroke-width="0.8" opacity="0.8"/>
+  <text x="146" y="140" font-family="monospace" font-size="8" fill="#FCB800" text-anchor="middle">🔍 searchDocuments()</text>
+  <text x="146" y="154" font-family="monospace" font-size="7" fill="#555" text-anchor="middle">Vector similarity search</text>
+
+  <rect x="66" y="170" width="160" height="36" rx="6" fill="#111" stroke="#333" stroke-width="0.8"/>
+  <text x="146" y="184" font-family="monospace" font-size="8" fill="#aaa" text-anchor="middle">🌐 webScrape()</text>
+  <text x="146" y="198" font-family="monospace" font-size="7" fill="#555" text-anchor="middle">Real-time web fetch</text>
+
+  <rect x="66" y="214" width="160" height="36" rx="6" fill="#111" stroke="#333" stroke-width="0.8"/>
+  <text x="146" y="228" font-family="monospace" font-size="8" fill="#aaa" text-anchor="middle">📊 analyzeCSV()</text>
+  <text x="146" y="242" font-family="monospace" font-size="7" fill="#555" text-anchor="middle">Structured data parse</text>
+
+  <rect x="66" y="258" width="160" height="36" rx="6" fill="#111" stroke="#333" stroke-width="0.8"/>
+  <text x="146" y="272" font-family="monospace" font-size="8" fill="#aaa" text-anchor="middle">🔗 callAPI()</text>
+  <text x="146" y="286" font-family="monospace" font-size="7" fill="#555" text-anchor="middle">External API requests</text>
+
+  <!-- Status indicator -->
+  <rect x="66" y="390" width="160" height="48" rx="6" fill="#FCB800" opacity="0.08" stroke="#FCB800" stroke-width="0.5"/>
+  <circle cx="82" cy="410" r="4" fill="#FCB800" opacity="0.9"/>
+  <circle cx="82" cy="410" r="7" fill="none" stroke="#FCB800" stroke-width="0.8" opacity="0.4"/>
+  <text x="92" y="413" font-family="monospace" font-size="8" fill="#FCB800">Agent Active</text>
+  <text x="82" y="430" font-family="monospace" font-size="7" fill="#555">Model: Claude Sonnet</text>
+
+  <!-- Chat area -->
+  <rect x="252" y="84" width="492" height="370" rx="8" fill="#080808" stroke="#1a1a1a" stroke-width="1"/>
+
+  <!-- Chat header -->
+  <rect x="252" y="84" width="492" height="44" rx="8" fill="#0d0d0d" stroke="#1a1a1a" stroke-width="1"/>
+  <rect x="252" y="112" width="492" height="16" fill="#0d0d0d"/>
+  <circle cx="274" cy="106" r="10" fill="#FCB800" opacity="0.15"/>
+  <text x="274" y="110" font-family="monospace" font-size="10" fill="#FCB800" text-anchor="middle">🤖</text>
+  <text x="292" y="104" font-family="monospace" font-size="10" fill="#fff" font-weight="bold">Agentic RAG Assistant</text>
+  <text x="292" y="116" font-family="monospace" font-size="8" fill="#555">FastAPI · Claude · MCP · RAG</text>
+  <circle cx="720" cy="106" r="5" fill="#28c840"/>
+
+  <!-- User message -->
+  <rect x="420" y="148" width="310" height="50" rx="10" fill="#FCB800" opacity="0.12" stroke="#FCB800" stroke-width="0.5"/>
+  <text x="432" y="165" font-family="monospace" font-size="8" fill="#FCB800">You</text>
+  <text x="432" y="180" font-family="monospace" font-size="8" fill="#ddd">Summarize the uploaded research</text>
+  <text x="432" y="192" font-family="monospace" font-size="8" fill="#ddd">paper on RAG architectures</text>
+
+  <!-- Agent thinking -->
+  <rect x="268" y="214" width="340" height="28" rx="6" fill="#111" stroke="#FCB800" stroke-width="0.5" opacity="0.6"/>
+  <text x="280" y="232" font-family="monospace" font-size="8" fill="#FCB800">⚡ Calling searchDocuments("RAG architectures")...</text>
+
+  <!-- Agent response -->
+  <rect x="268" y="256" width="350" height="90" rx="10" fill="#111" stroke="#1f1f1f" stroke-width="1"/>
+  <text x="280" y="274" font-family="monospace" font-size="8" fill="#888">Assistant</text>
+  <text x="280" y="290" font-family="monospace" font-size="8" fill="#ccc">Found 3 relevant sections. Here's a</text>
+  <text x="280" y="304" font-family="monospace" font-size="8" fill="#ccc">summary of the RAG architecture:</text>
+  <text x="280" y="318" font-family="monospace" font-size="8" fill="#FCB800">› Dense retrieval with FAISS indexing</text>
+  <text x="280" y="332" font-family="monospace" font-size="8" fill="#FCB800">› Cross-encoder reranking pipeline</text>
+
+  <!-- Source badges -->
+  <rect x="268" y="358" width="90" height="20" rx="10" fill="#1a1a1a" stroke="#2a2a2a" stroke-width="0.8"/>
+  <text x="313" y="372" font-family="monospace" font-size="7" fill="#555" text-anchor="middle">📄 paper.pdf</text>
+  <rect x="366" y="358" width="80" height="20" rx="10" fill="#1a1a1a" stroke="#2a2a2a" stroke-width="0.8"/>
+  <text x="406" y="372" font-family="monospace" font-size="7" fill="#555" text-anchor="middle">🌐 arxiv.org</text>
+
+  <!-- Input bar -->
+  <rect x="268" y="392" width="456" height="46" rx="8" fill="#111" stroke="#1f1f1f" stroke-width="1"/>
+  <text x="284" y="420" font-family="monospace" font-size="8" fill="#333">Ask anything about your documents...</text>
+  <rect x="690" y="398" width="28" height="28" rx="6" fill="#FCB800"/>
+  <text x="704" y="416" font-family="monospace" font-size="12" fill="#000" text-anchor="middle">↑</text>
+
+  <!-- Title watermark -->
+  <text x="400" y="488" font-family="monospace" font-size="9" fill="#222" text-anchor="middle">AGENTIC RAG CHATBOT · CLAUDE + MCP + FASTAPI</text>
+</svg>

@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir=false --import-alias=\"@/*\" --yes)",
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir=false --import-alias=\"@/*\" --yes --name=zeeshan-portfolio)",
+      "Read(//c/Users/arham/desktop/**)",
+      "Bash(npx create-next-app@latest zeeshan-portfolio --typescript --tailwind --eslint --app --src-dir=false --import-alias=\"@/*\" --yes)",
+      "Bash(cp -r \"/c/Users/arham/desktop/zeeshan-portfolio/.\" \"/c/Users/arham/desktop/Zeeshan Portfolio/\")",
+      "Bash(rm -rf \"/c/Users/arham/desktop/zeeshan-portfolio\")",
+      "Bash(npm install *)",
+      "Bash(node -e \"const p=require\\('./package.json'\\); console.log\\(Object.keys\\(p.dependencies||{}\\).join\\('\\\\n'\\)\\)\")",
+      "Bash(node -e \"console.log\\(require\\('./package.json'\\).dependencies\\)\")",
+      "Bash(npx tsc *)",
+      "Bash(node -e \"const ai = require\\('ai'\\); console.log\\(Object.keys\\(ai\\).filter\\(k => k.toLowerCase\\(\\).includes\\('stream'\\) || k.toLowerCase\\(\\).includes\\('chat'\\)\\).join\\('\\\\n'\\)\\)\")",
+      "Bash(node -e \"const l = require\\('lucide-react'\\); const icons = Object.keys\\(l\\).filter\\(k => k.toLowerCase\\(\\).includes\\('git'\\) || k.toLowerCase\\(\\).includes\\('link'\\) || k.toLowerCase\\(\\).includes\\('social'\\)\\); console.log\\(icons.slice\\(0,20\\).join\\('\\\\n'\\)\\)\")",
+      "Bash(node -e ' *)",
+      "Bash(node -e \"console.log\\(require\\('./node_modules/@ai-sdk/groq/package.json'\\).peerDependencies\\)\")",
+      "Bash(npm show *)",
+      "Bash(node -e \"const l = require\\('lucide-react'\\); console.log\\(Object.keys\\(l\\).filter\\(k => !k.includes\\('Icon'\\) && \\(k === 'Github' || k === 'Linkedin' || k === 'Twitter' || k === 'GitBranch' || k === 'Link2' || k === 'ExternalLink'\\)\\).join\\('\\\\n'\\)\\)\")",
+      "Bash(npm run *)",
+      "Bash(curl -s http://localhost:3000)",
+      "Bash(curl -s http://localhost:3001)",
+      "Bash(xargs ls *)"
+    ]
+  }
+}

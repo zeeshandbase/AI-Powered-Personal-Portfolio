@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#050505"/>
+  <pattern id="g" x="0" y="0" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FF4B4B" stroke-width="0.12" opacity="0.3"/>
+  </pattern>
+  <rect width="800" height="500" fill="url(#g)"/>
+
+  <!-- Browser chrome -->
+  <rect x="40" y="30" width="720" height="440" rx="12" fill="#0d0d0d" stroke="#1f1f1f" stroke-width="1.5"/>
+  <rect x="40" y="30" width="720" height="38" rx="12" fill="#111"/>
+  <rect x="40" y="56" width="720" height="12" fill="#111"/>
+  <circle cx="66" cy="49" r="5" fill="#ff5f57"/>
+  <circle cx="84" cy="49" r="5" fill="#febc2e"/>
+  <circle cx="102" cy="49" r="5" fill="#28c840"/>
+  <text x="360" y="53" font-family="monospace" font-size="9" fill="#555" text-anchor="middle">localhost:8501 · Streamlit AI Apps Suite</text>
+
+  <!-- Streamlit sidebar -->
+  <rect x="56" y="84" width="180" height="370" rx="8" fill="#0d0d0d" stroke="#1a1a1a" stroke-width="1"/>
+  <rect x="56" y="84" width="180" height="44" rx="8" fill="#FF4B4B" opacity="0.1" stroke="#FF4B4B" stroke-width="0.5"/>
+  <rect x="56" y="116" width="180" height="12" fill="#FF4B4B" opacity="0.05"/>
+  <text x="146" y="102" font-family="monospace" font-size="10" fill="#FF4B4B" text-anchor="middle" font-weight="bold">🔥 AI Apps Suite</text>
+  <text x="146" y="114" font-family="monospace" font-size="7" fill="#555" text-anchor="middle">Powered by Ollama</text>
+
+  <!-- Nav items -->
+  <rect x="66" y="138" width="160" height="28" rx="5" fill="#FF4B4B" opacity="0.15" stroke="#FF4B4B" stroke-width="0.5"/>
+  <text x="78" y="156" font-family="monospace" font-size="8" fill="#FF4B4B">📄 Document Q&amp;A</text>
+
+  <rect x="66" y="172" width="160" height="28" rx="5" fill="#111"/>
+  <text x="78" y="190" font-family="monospace" font-size="8" fill="#555">📊 Data Analyst</text>
+
+  <rect x="66" y="204" width="160" height="28" rx="5" fill="#111"/>
+  <text x="78" y="222" font-family="monospace" font-size="8" fill="#555">💻 Code Reviewer</text>
+
+  <rect x="66" y="236" width="160" height="28" rx="5" fill="#111"/>
+  <text x="78" y="254" font-family="monospace" font-size="8" fill="#555">🎨 Image Describer</text>
+
+  <line x1="66" y1="278" x2="226" y2="278" stroke="#1f1f1f" stroke-width="1"/>
+  <text x="78" y="296" font-family="monospace" font-size="8" fill="#666">Model</text>
+  <rect x="66" y="304" width="160" height="24" rx="5" fill="#111" stroke="#1f1f1f" stroke-width="0.8"/>
+  <text x="78" y="320" font-family="monospace" font-size="8" fill="#aaa">llama3.2:latest ▼</text>
+
+  <text x="78" y="344" font-family="monospace" font-size="8" fill="#666">Temperature</text>
+  <rect x="66" y="352" width="160" height="8" rx="4" fill="#1f1f1f"/>
+  <rect x="66" y="352" width="100" height="8" rx="4" fill="#FF4B4B" opacity="0.7"/>
+  <circle cx="166" cy="356" r="5" fill="#FF4B4B"/>
+
+  <text x="78" y="382" font-family="monospace" font-size="8" fill="#666">Max Tokens</text>
+  <rect x="66" y="390" width="160" height="22" rx="5" fill="#111" stroke="#1f1f1f" stroke-width="0.8"/>
+  <text x="78" y="405" font-family="monospace" font-size="8" fill="#aaa">2048</text>
+
+  <!-- Main content -->
+  <rect x="252" y="84" width="492" height="370" rx="8" fill="#080808" stroke="#1a1a1a" stroke-width="1"/>
+
+  <!-- App title -->
+  <text x="272" y="110" font-family="monospace" font-size="14" fill="#FF4B4B" font-weight="bold">📄 Document Q&amp;A</text>
+  <text x="272" y="126" font-family="monospace" font-size="8" fill="#555">Upload any document and ask questions — answers grounded in your content</text>
+
+  <!-- File uploader -->
+  <rect x="272" y="138" width="460" height="50" rx="8" fill="#0d0d0d" stroke="#FF4B4B" stroke-width="0.7" stroke-dasharray="4,3" opacity="0.6"/>
+  <text x="502" y="158" font-family="monospace" font-size="9" fill="#555" text-anchor="middle">📎 Drop your PDF here or click to upload</text>
+  <text x="502" y="176" font-family="monospace" font-size="8" fill="#333" text-anchor="middle">PDF, TXT, DOCX · Max 50MB</text>
+
+  <!-- Uploaded file badge -->
+  <rect x="272" y="198" width="200" height="22" rx="5" fill="#0f0a0a" stroke="#FF4B4B" stroke-width="0.5"/>
+  <text x="284" y="213" font-family="monospace" font-size="8" fill="#FF4B4B">✓ uploaded_paper.pdf · 2.3MB</text>
+
+  <!-- Chat messages -->
+  <rect x="470" y="198" width="262" height="26" rx="8" fill="#FF4B4B" opacity="0.12" stroke="#FF4B4B" stroke-width="0.5"/>
+  <text x="482" y="215" font-family="monospace" font-size="8" fill="#ddd">Summarize the key findings in 3 points</text>
+
+  <!-- Processing indicator -->
+  <rect x="272" y="234" width="300" height="18" rx="4" fill="#0d0d0d" stroke="#FF4B4B" stroke-width="0.4" opacity="0.5"/>
+  <text x="284" y="247" font-family="monospace" font-size="7" fill="#FF4B4B">⚡ Retrieving from 847 chunks... generating...</text>
+
+  <!-- AI response -->
+  <rect x="272" y="262" width="360" height="96" rx="8" fill="#0d0d0d" stroke="#1f1f1f" stroke-width="1"/>
+  <text x="284" y="278" font-family="monospace" font-size="8" fill="#888">🤖 Llama 3.2</text>
+  <text x="284" y="294" font-family="monospace" font-size="8" fill="#ccc">Key findings from the paper:</text>
+  <text x="284" y="308" font-family="monospace" font-size="8" fill="#FF4B4B">1.</text>
+  <text x="296" y="308" font-family="monospace" font-size="8" fill="#ccc"> RAG improves factual accuracy by 23%</text>
+  <text x="284" y="322" font-family="monospace" font-size="8" fill="#FF4B4B">2.</text>
+  <text x="296" y="322" font-family="monospace" font-size="8" fill="#ccc"> Dense retrieval outperforms BM25 sparse</text>
+  <text x="284" y="336" font-family="monospace" font-size="8" fill="#FF4B4B">3.</text>
+  <text x="296" y="336" font-family="monospace" font-size="8" fill="#ccc"> Reranking adds 8% additional precision</text>
+
+  <!-- Metric cards -->
+  <rect x="272" y="370" width="100" height="50" rx="6" fill="#0d0d0d" stroke="#FF4B4B" stroke-width="0.5" opacity="0.7"/>
+  <text x="322" y="390" font-family="monospace" font-size="11" fill="#FF4B4B" text-anchor="middle" font-weight="bold">847</text>
+  <text x="322" y="406" font-family="monospace" font-size="7" fill="#555" text-anchor="middle">Chunks indexed</text>
+
+  <rect x="382" y="370" width="100" height="50" rx="6" fill="#0d0d0d" stroke="#1f1f1f" stroke-width="0.5"/>
+  <text x="432" y="390" font-family="monospace" font-size="11" fill="#28c840" text-anchor="middle" font-weight="bold">1.2s</text>
+  <text x="432" y="406" font-family="monospace" font-size="7" fill="#555" text-anchor="middle">Response time</text>
+
+  <rect x="492" y="370" width="100" height="50" rx="6" fill="#0d0d0d" stroke="#1f1f1f" stroke-width="0.5"/>
+  <text x="542" y="390" font-family="monospace" font-size="11" fill="#FCB800" text-anchor="middle" font-weight="bold">100%</text>
+  <text x="542" y="406" font-family="monospace" font-size="7" fill="#555" text-anchor="middle">Local / Private</text>
+
+  <!-- Input -->
+  <rect x="272" y="430" width="432" height="18" rx="5" fill="#111" stroke="#1f1f1f" stroke-width="0.8"/>
+  <text x="284" y="443" font-family="monospace" font-size="7" fill="#333">Ask another question about the document...</text>
+
+  <text x="400" y="488" font-family="monospace" font-size="9" fill="#222" text-anchor="middle">STREAMLIT AI APPS · OLLAMA · LOCAL LLM · PYTHON SDK</text>
+</svg>

@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#050505"/>
+  <pattern id="g" x="0" y="0" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#7C3AED" stroke-width="0.15" opacity="0.25"/>
+  </pattern>
+  <rect width="800" height="500" fill="url(#g)"/>
+  <ellipse cx="400" cy="250" rx="280" ry="200" fill="#7C3AED" opacity="0.04"/>
+
+  <!-- Browser chrome -->
+  <rect x="40" y="30" width="720" height="440" rx="12" fill="#0d0d0d" stroke="#1f1f1f" stroke-width="1.5"/>
+  <rect x="40" y="30" width="720" height="38" rx="12" fill="#111"/>
+  <rect x="40" y="56" width="720" height="12" fill="#111"/>
+  <circle cx="66" cy="49" r="5" fill="#ff5f57"/>
+  <circle cx="84" cy="49" r="5" fill="#febc2e"/>
+  <circle cx="102" cy="49" r="5" fill="#28c840"/>
+  <text x="360" y="53" font-family="monospace" font-size="9" fill="#555" text-anchor="middle">AI Voice Chatbot · Ollama + LiveKit</text>
+
+  <!-- Central voice UI -->
+  <!-- Voice orb -->
+  <circle cx="400" cy="220" r="90" fill="#7C3AED" opacity="0.06"/>
+  <circle cx="400" cy="220" r="75" fill="#7C3AED" opacity="0.08"/>
+  <circle cx="400" cy="220" r="60" fill="#7C3AED" opacity="0.12"/>
+  <circle cx="400" cy="220" r="45" fill="#0d0d0d" stroke="#7C3AED" stroke-width="1.5"/>
+  <circle cx="400" cy="220" r="40" fill="#0d0d0d" stroke="#7C3AED" stroke-width="0.5" opacity="0.5"/>
+
+  <!-- Mic icon -->
+  <rect x="392" y="200" width="16" height="26" rx="8" fill="#7C3AED"/>
+  <path d="M 383 222 Q 383 240 400 240 Q 417 240 417 222" stroke="#7C3AED" stroke-width="2" fill="none"/>
+  <line x1="400" y1="240" x2="400" y2="248" stroke="#7C3AED" stroke-width="2"/>
+  <line x1="393" y1="248" x2="407" y2="248" stroke="#7C3AED" stroke-width="2"/>
+
+  <!-- Waveform bars animated look -->
+  <rect x="170" y="195" width="6" height="20" rx="3" fill="#7C3AED" opacity="0.3"/>
+  <rect x="182" y="185" width="6" height="40" rx="3" fill="#7C3AED" opacity="0.5"/>
+  <rect x="194" y="175" width="6" height="60" rx="3" fill="#7C3AED" opacity="0.7"/>
+  <rect x="206" y="185" width="6" height="40" rx="3" fill="#7C3AED" opacity="0.5"/>
+  <rect x="218" y="200" width="6" height="16" rx="3" fill="#7C3AED" opacity="0.4"/>
+  <rect x="230" y="190" width="6" height="30" rx="3" fill="#7C3AED" opacity="0.6"/>
+  <rect x="242" y="180" width="6" height="50" rx="3" fill="#7C3AED" opacity="0.8"/>
+  <rect x="254" y="190" width="6" height="30" rx="3" fill="#7C3AED" opacity="0.5"/>
+  <rect x="266" y="200" width="6" height="16" rx="3" fill="#7C3AED" opacity="0.3"/>
+  <rect x="278" y="188" width="6" height="36" rx="3" fill="#7C3AED" opacity="0.6"/>
+  <rect x="290" y="195" width="6" height="22" rx="3" fill="#7C3AED" opacity="0.4"/>
+  <rect x="302" y="183" width="6" height="46" rx="3" fill="#7C3AED" opacity="0.7"/>
+
+  <rect x="510" y="195" width="6" height="20" rx="3" fill="#FCB800" opacity="0.3"/>
+  <rect x="522" y="183" width="6" height="46" rx="3" fill="#FCB800" opacity="0.7"/>
+  <rect x="534" y="175" width="6" height="60" rx="3" fill="#FCB800" opacity="0.9"/>
+  <rect x="546" y="185" width="6" height="40" rx="3" fill="#FCB800" opacity="0.6"/>
+  <rect x="558" y="198" width="6" height="18" rx="3" fill="#FCB800" opacity="0.4"/>
+  <rect x="570" y="188" width="6" height="36" rx="3" fill="#FCB800" opacity="0.7"/>
+  <rect x="582" y="178" width="6" height="54" rx="3" fill="#FCB800" opacity="0.8"/>
+  <rect x="594" y="190" width="6" height="32" rx="3" fill="#FCB800" opacity="0.5"/>
+  <rect x="606" y="200" width="6" height="16" rx="3" fill="#FCB800" opacity="0.4"/>
+  <rect x="618" y="186" width="6" height="38" rx="3" fill="#FCB800" opacity="0.6"/>
+
+  <!-- Pipeline labels -->
+  <rect x="56" y="290" width="130" height="56" rx="8" fill="#0d0d0d" stroke="#7C3AED" stroke-width="0.8"/>
+  <text x="121" y="312" font-family="monospace" font-size="9" fill="#7C3AED" text-anchor="middle">🎤 STT</text>
+  <text x="121" y="327" font-family="monospace" font-size="8" fill="#888" text-anchor="middle">Whisper / Deepgram</text>
+  <text x="121" y="339" font-family="monospace" font-size="7" fill="#555" text-anchor="middle">Speech → Text</text>
+
+  <rect x="210" y="290" width="130" height="56" rx="8" fill="#0d0d0d" stroke="#1f1f1f" stroke-width="0.8"/>
+  <text x="275" y="312" font-family="monospace" font-size="9" fill="#aaa" text-anchor="middle">🧠 LLM</text>
+  <text x="275" y="327" font-family="monospace" font-size="8" fill="#888" text-anchor="middle">Ollama Local</text>
+  <text x="275" y="339" font-family="monospace" font-size="7" fill="#555" text-anchor="middle">Llama 3 Reasoning</text>
+
+  <rect x="364" y="290" width="130" height="56" rx="8" fill="#0d0d0d" stroke="#FCB800" stroke-width="0.8"/>
+  <text x="429" y="312" font-family="monospace" font-size="9" fill="#FCB800" text-anchor="middle">🔊 TTS</text>
+  <text x="429" y="327" font-family="monospace" font-size="8" fill="#888" text-anchor="middle">ElevenLabs Voice</text>
+  <text x="429" y="339" font-family="monospace" font-size="7" fill="#555" text-anchor="middle">Text → Speech</text>
+
+  <rect x="518" y="290" width="130" height="56" rx="8" fill="#0d0d0d" stroke="#1f1f1f" stroke-width="0.8"/>
+  <text x="583" y="312" font-family="monospace" font-size="9" fill="#aaa" text-anchor="middle">📡 LiveKit</text>
+  <text x="583" y="327" font-family="monospace" font-size="8" fill="#888" text-anchor="middle">WebRTC Streaming</text>
+  <text x="583" y="339" font-family="monospace" font-size="7" fill="#555" text-anchor="middle">Real-time Audio</text>
+
+  <rect x="672" y="290" width="88" height="56" rx="8" fill="#0d0d0d" stroke="#1f1f1f" stroke-width="0.8"/>
+  <text x="716" y="312" font-family="monospace" font-size="9" fill="#aaa" text-anchor="middle">🐳 Docker</text>
+  <text x="716" y="327" font-family="monospace" font-size="8" fill="#888" text-anchor="middle">Containerized</text>
+  <text x="716" y="339" font-family="monospace" font-size="7" fill="#555" text-anchor="middle">Deployed</text>
+
+  <!-- Arrows -->
+  <line x1="186" y1="318" x2="210" y2="318" stroke="#333" stroke-width="1.5"/>
+  <polygon points="210,314 218,318 210,322" fill="#333"/>
+  <line x1="340" y1="318" x2="364" y2="318" stroke="#333" stroke-width="1.5"/>
+  <polygon points="364,314 372,318 364,322" fill="#333"/>
+  <line x1="494" y1="318" x2="518" y2="318" stroke="#333" stroke-width="1.5"/>
+  <polygon points="518,314 526,318 518,322" fill="#333"/>
+  <line x1="648" y1="318" x2="672" y2="318" stroke="#333" stroke-width="1.5"/>
+  <polygon points="672,314 680,318 672,322" fill="#333"/>
+
+  <!-- Status bar -->
+  <rect x="56" y="370" width="350" height="30" rx="6" fill="#0d0d0d" stroke="#1f1f1f" stroke-width="0.8"/>
+  <circle cx="76" cy="385" r="5" fill="#7C3AED"/>
+  <circle cx="76" cy="385" r="8" fill="none" stroke="#7C3AED" stroke-width="0.8" opacity="0.5"/>
+  <text x="92" y="389" font-family="monospace" font-size="8" fill="#7C3AED">Listening... speak your question</text>
+
+  <rect x="420" y="370" width="340" height="30" rx="6" fill="#0d0d0d" stroke="#FCB800" stroke-width="0.5" opacity="0.6"/>
+  <text x="590" y="389" font-family="monospace" font-size="8" fill="#FCB800" text-anchor="middle">Latency: 280ms · Local inference · 0 cloud cost</text>
+
+  <!-- Title -->
+  <text x="400" y="100" font-family="monospace" font-size="14" fill="#7C3AED" text-anchor="middle" font-weight="bold">AI VOICE CHATBOT</text>
+  <text x="400" y="118" font-family="monospace" font-size="9" fill="#555" text-anchor="middle">Ollama · LiveKit · WebRTC · Local LLM</text>
+
+  <text x="400" y="488" font-family="monospace" font-size="9" fill="#222" text-anchor="middle">AI VOICE CHATBOT · OLLAMA + LIVEKIT + WEBRTC</text>
+</svg>

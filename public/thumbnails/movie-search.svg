@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#050505"/>
+  <pattern id="g" x="0" y="0" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E50914" stroke-width="0.12" opacity="0.2"/>
+  </pattern>
+  <rect width="800" height="500" fill="url(#g)"/>
+
+  <!-- Browser -->
+  <rect x="40" y="30" width="720" height="440" rx="12" fill="#0d0d0d" stroke="#1f1f1f" stroke-width="1.5"/>
+  <rect x="40" y="30" width="720" height="38" rx="12" fill="#111"/>
+  <rect x="40" y="56" width="720" height="12" fill="#111"/>
+  <circle cx="66" cy="49" r="5" fill="#ff5f57"/>
+  <circle cx="84" cy="49" r="5" fill="#febc2e"/>
+  <circle cx="102" cy="49" r="5" fill="#28c840"/>
+  <text x="360" y="53" font-family="monospace" font-size="9" fill="#555" text-anchor="middle">localhost:8000 · CineSearch — Movie Search Engine</text>
+
+  <!-- Navbar -->
+  <rect x="56" y="84" width="688" height="44" rx="8" fill="#0d0d0d" stroke="#1a1a1a" stroke-width="1"/>
+  <text x="80" y="111" font-family="monospace" font-size="14" fill="#E50914" font-weight="bold">🎬 CineSearch</text>
+  <rect x="300" y="92" width="340" height="28" rx="14" fill="#111" stroke="#1f1f1f" stroke-width="1"/>
+  <text x="316" y="109" font-family="monospace" font-size="8" fill="#444">🔍  Search movies, genres, directors...</text>
+  <rect x="660" y="96" width="70" height="20" rx="10" fill="#E50914" opacity="0.9"/>
+  <text x="695" y="110" font-family="monospace" font-size="7" fill="#fff" text-anchor="middle">Sign In</text>
+
+  <!-- Filter bar -->
+  <rect x="56" y="140" width="688" height="30" rx="6" fill="#0a0a0a" stroke="#1a1a1a" stroke-width="1"/>
+  <text x="72" y="159" font-family="monospace" font-size="7" fill="#555">Genre:</text>
+  <rect x="110" y="147" width="60" height="16" rx="8" fill="#E50914" opacity="0.2" stroke="#E50914" stroke-width="0.5"/>
+  <text x="140" y="158" font-family="monospace" font-size="7" fill="#E50914" text-anchor="middle">Action</text>
+  <rect x="178" y="147" width="60" height="16" rx="8" fill="#111" stroke="#333" stroke-width="0.5"/>
+  <text x="208" y="158" font-family="monospace" font-size="7" fill="#666" text-anchor="middle">Drama</text>
+  <rect x="246" y="147" width="60" height="16" rx="8" fill="#111" stroke="#333" stroke-width="0.5"/>
+  <text x="276" y="158" font-family="monospace" font-size="7" fill="#666" text-anchor="middle">Sci-Fi</text>
+  <rect x="314" y="147" width="70" height="16" rx="8" fill="#111" stroke="#333" stroke-width="0.5"/>
+  <text x="349" y="158" font-family="monospace" font-size="7" fill="#666" text-anchor="middle">Thriller</text>
+  <text x="420" y="159" font-family="monospace" font-size="7" fill="#555">Rating: ★ 7.0+</text>
+  <text x="530" y="159" font-family="monospace" font-size="7" fill="#555">Year: 2020–2024</text>
+  <text x="640" y="159" font-family="monospace" font-size="7" fill="#E50914">Clear filters ×</text>
+
+  <!-- Movie grid - row 1 -->
+  <!-- Movie card 1 -->
+  <rect x="56" y="182" width="155" height="220" rx="8" fill="#111" stroke="#1f1f1f" stroke-width="1"/>
+  <rect x="56" y="182" width="155" height="140" rx="8" fill="#1a0000"/>
+  <rect x="56" y="310" width="155" height="12" fill="#111"/>
+  <text x="134" y="246" font-family="monospace" font-size="28" text-anchor="middle" fill="#E50914" opacity="0.8">🎬</text>
+  <rect x="66" y="318" width="50" height="14" rx="7" fill="#E50914" opacity="0.2"/>
+  <text x="91" y="329" font-family="monospace" font-size="7" fill="#E50914" text-anchor="middle">Action</text>
+  <text x="68" y="348" font-family="monospace" font-size="8" fill="#fff" font-weight="bold">Dune: Part Two</text>
+  <text x="68" y="362" font-family="monospace" font-size="7" fill="#888">2024 · Denis Villeneuve</text>
+  <text x="68" y="378" font-family="monospace" font-size="8" fill="#FCB800">★ 8.5</text>
+  <text x="120" y="378" font-family="monospace" font-size="7" fill="#555">166 min</text>
+  <text x="68" y="392" font-family="monospace" font-size="7" fill="#555">Sci-Fi · Adventure</text>
+
+  <!-- Movie card 2 -->
+  <rect x="223" y="182" width="155" height="220" rx="8" fill="#111" stroke="#E50914" stroke-width="0.8" opacity="0.6"/>
+  <rect x="223" y="182" width="155" height="140" rx="8" fill="#001a1a"/>
+  <rect x="223" y="310" width="155" height="12" fill="#111"/>
+  <text x="301" y="246" font-family="monospace" font-size="28" text-anchor="middle" fill="#00bcd4" opacity="0.8">🌊</text>
+  <rect x="233" y="318" width="40" height="14" rx="7" fill="#00bcd4" opacity="0.2"/>
+  <text x="253" y="329" font-family="monospace" font-size="7" fill="#00bcd4" text-anchor="middle">Sci-Fi</text>
+  <text x="235" y="348" font-family="monospace" font-size="8" fill="#fff" font-weight="bold">Oppenheimer</text>
+  <text x="235" y="362" font-family="monospace" font-size="7" fill="#888">2023 · Christopher Nolan</text>
+  <text x="235" y="378" font-family="monospace" font-size="8" fill="#FCB800">★ 8.3</text>
+  <text x="287" y="378" font-family="monospace" font-size="7" fill="#555">180 min</text>
+  <text x="235" y="392" font-family="monospace" font-size="7" fill="#555">Drama · History</text>
+
+  <!-- Movie card 3 -->
+  <rect x="390" y="182" width="155" height="220" rx="8" fill="#111" stroke="#1f1f1f" stroke-width="1"/>
+  <rect x="390" y="182" width="155" height="140" rx="8" fill="#0d1a00"/>
+  <rect x="390" y="310" width="155" height="12" fill="#111"/>
+  <text x="468" y="246" font-family="monospace" font-size="28" text-anchor="middle" fill="#4caf50" opacity="0.8">🦁</text>
+  <rect x="400" y="318" width="50" height="14" rx="7" fill="#4caf50" opacity="0.2"/>
+  <text x="425" y="329" font-family="monospace" font-size="7" fill="#4caf50" text-anchor="middle">Drama</text>
+  <text x="402" y="348" font-family="monospace" font-size="8" fill="#fff" font-weight="bold">Poor Things</text>
+  <text x="402" y="362" font-family="monospace" font-size="7" fill="#888">2023 · Yorgos Lanthimos</text>
+  <text x="402" y="378" font-family="monospace" font-size="8" fill="#FCB800">★ 7.9</text>
+  <text x="454" y="378" font-family="monospace" font-size="7" fill="#555">141 min</text>
+  <text x="402" y="392" font-family="monospace" font-size="7" fill="#555">Comedy · Fantasy</text>
+
+  <!-- Movie card 4 -->
+  <rect x="557" y="182" width="155" height="220" rx="8" fill="#111" stroke="#1f1f1f" stroke-width="1"/>
+  <rect x="557" y="182" width="155" height="140" rx="8" fill="#1a1400"/>
+  <rect x="557" y="310" width="155" height="12" fill="#111"/>
+  <text x="635" y="246" font-family="monospace" font-size="28" text-anchor="middle" fill="#FCB800" opacity="0.8">🤠</text>
+  <rect x="567" y="318" width="55" height="14" rx="7" fill="#FCB800" opacity="0.2"/>
+  <text x="594" y="329" font-family="monospace" font-size="7" fill="#FCB800" text-anchor="middle">Western</text>
+  <text x="569" y="348" font-family="monospace" font-size="8" fill="#fff" font-weight="bold">Killers of...</text>
+  <text x="569" y="362" font-family="monospace" font-size="7" fill="#888">2023 · Martin Scorsese</text>
+  <text x="569" y="378" font-family="monospace" font-size="8" fill="#FCB800">★ 7.7</text>
+  <text x="621" y="378" font-family="monospace" font-size="7" fill="#555">206 min</text>
+  <text x="569" y="392" font-family="monospace" font-size="7" fill="#555">Crime · Drama</text>
+
+  <!-- Result count & pagination -->
+  <rect x="56" y="416" width="688" height="28" rx="6" fill="#0a0a0a" stroke="#1a1a1a" stroke-width="0.8"/>
+  <text x="72" y="433" font-family="monospace" font-size="8" fill="#555">Showing 4 of 2,847 movies · FastAPI backend</text>
+  <rect x="620" y="422" width="48" height="16" rx="4" fill="#E50914" opacity="0.8"/>
+  <text x="644" y="433" font-family="monospace" font-size="7" fill="#fff" text-anchor="middle">Next →</text>
+  <text x="600" y="433" font-family="monospace" font-size="8" fill="#555">1  2  3  ...</text>
+
+  <text x="400" y="488" font-family="monospace" font-size="9" fill="#222" text-anchor="middle">MOVIE SEARCH ENGINE · HTML + CSS + JAVASCRIPT + FASTAPI</text>
+</svg>

@@ -1,0 +1,62 @@
+{
+  "categories": [
+    {
+      "name": "Generative & Agentic AI",
+      "icon": "🤖",
+      "skills": [
+        { "name": "Anthropic Claude", "level": 95 },
+        { "name": "Agentic RAG", "level": 92 },
+        { "name": "Multi-Agent Workflows", "level": 90 },
+        { "name": "MCP (Model Context Protocol)", "level": 88 },
+        { "name": "LangChain", "level": 85 },
+        { "name": "Ollama (Local LLMs)", "level": 90 },
+        { "name": "Prompt Engineering", "level": 88 }
+      ]
+    },
+    {
+      "name": "Python & Backend",
+      "icon": "🐍",
+      "skills": [
+        { "name": "Python", "level": 95 },
+        { "name": "FastAPI", "level": 90 },
+        { "name": "Streamlit", "level": 85 },
+        { "name": "Pandas / NumPy", "level": 88 },
+        { "name": "REST API Design", "level": 85 }
+      ]
+    },
+    {
+      "name": "Database & Data",
+      "icon": "🗄️",
+      "skills": [
+        { "name": "PostgreSQL / MySQL", "level": 90 },
+        { "name": "Google BigQuery", "level": 85 },
+        { "name": "DBMS Design", "level": 88 },
+        { "name": "SQL", "level": 92 },
+        { "name": "Supabase", "level": 80 },
+        { "name": "Data Analysis", "level": 88 }
+      ]
+    },
+    {
+      "name": "Web & Frontend",
+      "icon": "🌐",
+      "skills": [
+        { "name": "React.js", "level": 80 },
+        { "name": "Next.js", "level": 75 },
+        { "name": "Tailwind CSS", "level": 82 },
+        { "name": "JavaScript", "level": 80 },
+        { "name": "HTML / CSS", "level": 88 }
+      ]
+    },
+    {
+      "name": "DevOps & Tools",
+      "icon": "🛠️",
+      "skills": [
+        { "name": "Docker", "level": 82 },
+        { "name": "Git / GitHub", "level": 88 },
+        { "name": "LiveKit (Voice AI)", "level": 78 },
+        { "name": "Vercel", "level": 75 },
+        { "name": "OpenUI", "level": 80 }
+      ]
+    }
+  ]
+}

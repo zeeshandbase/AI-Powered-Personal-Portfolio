@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#050505"/>
+  <pattern id="g" x="0" y="0" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#4285F4" stroke-width="0.15" opacity="0.3"/>
+  </pattern>
+  <rect width="800" height="500" fill="url(#g)"/>
+  <ellipse cx="400" cy="250" rx="320" ry="200" fill="#4285F4" opacity="0.03"/>
+
+  <!-- Browser chrome -->
+  <rect x="40" y="30" width="720" height="440" rx="12" fill="#0d0d0d" stroke="#1f1f1f" stroke-width="1.5"/>
+  <rect x="40" y="30" width="720" height="38" rx="12" fill="#111"/>
+  <rect x="40" y="56" width="720" height="12" fill="#111"/>
+  <circle cx="66" cy="49" r="5" fill="#ff5f57"/>
+  <circle cx="84" cy="49" r="5" fill="#febc2e"/>
+  <circle cx="102" cy="49" r="5" fill="#28c840"/>
+  <rect x="160" y="40" width="400" height="18" rx="4" fill="#1a1a1a" stroke="#2a2a2a" stroke-width="1"/>
+  <text x="360" y="53" font-family="monospace" font-size="9" fill="#555" text-anchor="middle">Claude + BigQuery MCP Integration</text>
+
+  <!-- Left panel - MCP Tools -->
+  <rect x="56" y="84" width="210" height="370" rx="8" fill="#0a0a0a" stroke="#1a1a1a" stroke-width="1"/>
+  <rect x="56" y="84" width="210" height="36" rx="8" fill="#0d0d0d" stroke="#1a1a1a" stroke-width="1"/>
+  <rect x="56" y="108" width="210" height="12" fill="#0d0d0d"/>
+  <text x="161" y="107" font-family="monospace" font-size="10" fill="#4285F4" text-anchor="middle" font-weight="bold">MCP TOOLS</text>
+
+  <!-- MCP Tool cards -->
+  <rect x="66" y="132" width="190" height="42" rx="6" fill="#0f1923" stroke="#4285F4" stroke-width="0.8"/>
+  <text x="156" y="148" font-family="monospace" font-size="8" fill="#4285F4" text-anchor="middle">🔍 query_bigquery()</text>
+  <text x="156" y="163" font-family="monospace" font-size="7" fill="#555" text-anchor="middle">Execute SQL on BigQuery</text>
+
+  <rect x="66" y="182" width="190" height="42" rx="6" fill="#111" stroke="#333" stroke-width="0.8"/>
+  <text x="156" y="198" font-family="monospace" font-size="8" fill="#aaa" text-anchor="middle">📋 list_tables()</text>
+  <text x="156" y="213" font-family="monospace" font-size="7" fill="#555" text-anchor="middle">Browse dataset schemas</text>
+
+  <rect x="66" y="232" width="190" height="42" rx="6" fill="#111" stroke="#333" stroke-width="0.8"/>
+  <text x="156" y="248" font-family="monospace" font-size="8" fill="#aaa" text-anchor="middle">📊 get_schema(table)</text>
+  <text x="156" y="263" font-family="monospace" font-size="7" fill="#555" text-anchor="middle">Inspect table structure</text>
+
+  <rect x="66" y="282" width="190" height="42" rx="6" fill="#111" stroke="#333" stroke-width="0.8"/>
+  <text x="156" y="298" font-family="monospace" font-size="8" fill="#aaa" text-anchor="middle">💾 export_results()</text>
+  <text x="156" y="313" font-family="monospace" font-size="7" fill="#555" text-anchor="middle">Download as CSV/JSON</text>
+
+  <!-- BigQuery status -->
+  <rect x="66" y="390" width="190" height="48" rx="6" fill="#0f1923" stroke="#4285F4" stroke-width="0.5"/>
+  <text x="156" y="408" font-family="monospace" font-size="8" fill="#4285F4" text-anchor="middle">● BigQuery Connected</text>
+  <text x="156" y="422" font-family="monospace" font-size="7" fill="#555" text-anchor="middle">Project: my-gcp-project</text>
+  <text x="156" y="434" font-family="monospace" font-size="7" fill="#555" text-anchor="middle">Dataset: sales_data</text>
+
+  <!-- Main chat + results area -->
+  <rect x="282" y="84" width="462" height="370" rx="8" fill="#080808" stroke="#1a1a1a" stroke-width="1"/>
+
+  <!-- Header -->
+  <rect x="282" y="84" width="462" height="44" rx="8" fill="#0d0d0d"/>
+  <rect x="282" y="112" width="462" height="16" fill="#0d0d0d"/>
+  <text x="308" y="104" font-family="monospace" font-size="10" fill="#fff" font-weight="bold">Natural Language → BigQuery SQL</text>
+  <text x="308" y="116" font-family="monospace" font-size="8" fill="#555">Ask questions, get instant SQL results</text>
+
+  <!-- NL query input -->
+  <rect x="296" y="144" width="432" height="36" rx="8" fill="#111" stroke="#4285F4" stroke-width="0.8"/>
+  <text x="310" y="157" font-family="monospace" font-size="8" fill="#888">💬 Natural Language Query</text>
+  <text x="310" y="172" font-family="monospace" font-size="9" fill="#ccc">"Show top 10 products by revenue last quarter"</text>
+
+  <!-- Generated SQL -->
+  <rect x="296" y="192" width="432" height="76" rx="8" fill="#0a1020" stroke="#4285F4" stroke-width="0.5" opacity="0.8"/>
+  <text x="310" y="208" font-family="monospace" font-size="8" fill="#4285F4">Generated SQL ⚡</text>
+  <text x="310" y="224" font-family="monospace" font-size="8" fill="#7ec8ff">SELECT</text>
+  <text x="340" y="224" font-family="monospace" font-size="8" fill="#ccc"> product_name, SUM(revenue) AS total</text>
+  <text x="310" y="238" font-family="monospace" font-size="8" fill="#7ec8ff">FROM</text>
+  <text x="340" y="238" font-family="monospace" font-size="8" fill="#ccc"> sales_data.transactions</text>
+  <text x="310" y="252" font-family="monospace" font-size="8" fill="#7ec8ff">WHERE</text>
+  <text x="340" y="252" font-family="monospace" font-size="8" fill="#ccc"> QUARTER(date) = QUARTER(CURRENT_DATE())-1</text>
+  <text x="310" y="266" font-family="monospace" font-size="8" fill="#7ec8ff">ORDER BY</text>
+  <text x="360" y="266" font-family="monospace" font-size="8" fill="#ccc"> total DESC LIMIT 10</text>
+
+  <!-- Results table -->
+  <rect x="296" y="280" width="432" height="120" rx="8" fill="#0a0a0a" stroke="#1f1f1f" stroke-width="1"/>
+  <rect x="296" y="280" width="432" height="22" rx="8" fill="#111"/>
+  <rect x="296" y="290" width="432" height="12" fill="#111"/>
+  <text x="310" y="295" font-family="monospace" font-size="8" fill="#FCB800">product_name</text>
+  <text x="510" y="295" font-family="monospace" font-size="8" fill="#FCB800">total_revenue</text>
+  <text x="650" y="295" font-family="monospace" font-size="8" fill="#FCB800">rank</text>
+  <line x1="296" y1="302" x2="728" y2="302" stroke="#1f1f1f" stroke-width="1"/>
+
+  <text x="310" y="318" font-family="monospace" font-size="8" fill="#ccc">Cloud Storage Pro</text>
+  <text x="510" y="318" font-family="monospace" font-size="8" fill="#28c840">$2,847,293</text>
+  <text x="650" y="318" font-family="monospace" font-size="8" fill="#FCB800">#1</text>
+
+  <text x="310" y="333" font-family="monospace" font-size="8" fill="#ccc">AI Analytics Suite</text>
+  <text x="510" y="333" font-family="monospace" font-size="8" fill="#28c840">$1,923,847</text>
+  <text x="650" y="333" font-family="monospace" font-size="8" fill="#aaa">#2</text>
+
+  <text x="310" y="348" font-family="monospace" font-size="8" fill="#ccc">Enterprise API Plan</text>
+  <text x="510" y="348" font-family="monospace" font-size="8" fill="#28c840">$1,654,120</text>
+  <text x="650" y="348" font-family="monospace" font-size="8" fill="#aaa">#3</text>
+
+  <text x="310" y="363" font-family="monospace" font-size="8" fill="#555">DataPipeline Plus</text>
+  <text x="510" y="363" font-family="monospace" font-size="8" fill="#555">$987,450</text>
+  <text x="650" y="363" font-family="monospace" font-size="8" fill="#555">#4</text>
+
+  <text x="310" y="378" font-family="monospace" font-size="8" fill="#555">ML Model Hub</text>
+  <text x="510" y="378" font-family="monospace" font-size="8" fill="#555">$756,890</text>
+  <text x="650" y="378" font-family="monospace" font-size="8" fill="#555">#5</text>
+
+  <!-- Stats row -->
+  <rect x="296" y="412" width="130" height="32" rx="6" fill="#0f1923" stroke="#4285F4" stroke-width="0.5"/>
+  <text x="361" y="424" font-family="monospace" font-size="7" fill="#4285F4" text-anchor="middle">⏱ 0.34s query time</text>
+  <text x="361" y="438" font-family="monospace" font-size="7" fill="#555" text-anchor="middle">BigQuery processed</text>
+
+  <rect x="436" y="412" width="130" height="32" rx="6" fill="#0a1a0a" stroke="#28c840" stroke-width="0.5"/>
+  <text x="501" y="424" font-family="monospace" font-size="7" fill="#28c840" text-anchor="middle">✓ 1,247 rows scanned</text>
+  <text x="501" y="438" font-family="monospace" font-size="7" fill="#555" text-anchor="middle">0 errors</text>
+
+  <rect x="576" y="412" width="150" height="32" rx="6" fill="#111" stroke="#333" stroke-width="0.5"/>
+  <text x="651" y="424" font-family="monospace" font-size="7" fill="#aaa" text-anchor="middle">📥 Export results</text>
+  <text x="651" y="438" font-family="monospace" font-size="7" fill="#555" text-anchor="middle">CSV / JSON / Sheets</text>
+
+  <text x="400" y="488" font-family="monospace" font-size="9" fill="#222" text-anchor="middle">CLAUDE + BIGQUERY MCP · NATURAL LANGUAGE TO SQL</text>
+</svg>
